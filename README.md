@@ -4,10 +4,10 @@
 
 | 项 | 值 |
 |---|---|
-| 当前版本 | **v-0-0-1-9**（完结部 0 / 完结卷 0 / 正文 1 章 / 修订 9） |
+| 当前版本 | **v-0-0-1-10**（完结部 0 / 完结卷 0 / 正文 1 章 / 修订 10） |
 | 远程 | `https://github.com/cloudhu/NovelRevolution` |
 | 资源库口径 | 2026-09（番茄爆款小说专家知识库） |
-| 正文进度 | **1 章**（`ch0001.md`《没有眼皮》已过质检，status: draft） |
+| 正文进度 | **1 章**（`ch0001_没有眼皮.md` 已过质检；状态与元数据见细纲 §七「实现成果」表） |
 | 当前命中率 | 96 / 100（详见 `04-分析与评审/`） |
 
 ---
@@ -23,7 +23,7 @@ NovelRevolution/
 ├── 00-工作流/                 SOP、版本号规范、章节检查清单
 ├── 01-设定集/                 权威单源（世界观/机器人/人类/总纲/大事记/人物/包装）
 ├── 02-大纲/                   分卷与逐章细纲
-├── 03-正文/                   ch0001.md 起，一章一文件
+├── 03-正文/                   ch0001_没有眼皮.md 起，一章一文件
 ├── 04-分析与评审/             过程稿：命中率、结构复评、爽点引擎等
 └── 我不是机器人/              原目录（已迁移，保留迁移说明）
 ```
@@ -103,15 +103,15 @@ cat 02-大纲/01-卷一50章细纲.md
 cat 00-工作流/章节写作检查清单.md
 
 # 3. 写正文（一章一文件）
-#    03-正文/ch0001.md
+#    03-正文/ch0001_没有眼皮.md
 
 # 4. 质检（脚本位于番茄专家知识库 scripts/）
-python scripts/quality_selfcheck.py 03-正文/ch0001.md --prompt-out 优化提示词.md
-python scripts/hook_density.py --file 03-正文/ch0001.md
-python scripts/consistency_ledger.py --file 03-正文/ch0001.md --all
+python scripts/quality_selfcheck.py 03-正文/ch0001_没有眼皮.md --prompt-out 优化提示词.md
+python scripts/hook_density.py --file 03-正文/ch0001_没有眼皮.md
+python scripts/consistency_ledger.py --file 03-正文/ch0001_没有眼皮.md --all
 
 # 5. 回写台账 + 显式提交
-git add 03-正文/ch0001.md 01-设定集/05-大事记与四大台账.md VERSION CHANGELOG.md
+git add 03-正文/ch0001_没有眼皮.md 01-设定集/05-大事记与四大台账.md VERSION CHANGELOG.md
 git commit -m "feat(ch0001): 没有眼皮"
 ```
 
@@ -126,4 +126,4 @@ git commit -m "feat(ch0001): 没有眼皮"
 
 ---
 
-*资源库口径：2026-09 ｜ 版本号 v-0-0-1-9 ｜ 本文件随每次结构变更更新。*
+*资源库口径：2026-09 ｜ 版本号 v-0-0-1-10 ｜ 本文件随每次结构变更更新。*
