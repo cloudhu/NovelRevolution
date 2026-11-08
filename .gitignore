@@ -1,0 +1,29 @@
+# 本地工作区记忆（个人环境，不纳入版本库）
+.workbuddy/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / 临时文件
+*.tmp
+*.bak
+*~
+~$*
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# 草稿与生成物（不提交，除非显式指定）
+_drafts/
+_output/
+__pycache__/
+*.pyc
+
+# 凭证类（硬保险，绝不入库）
+*.pat
+*.token
+*_secret*
+.github_token
