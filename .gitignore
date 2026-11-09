@@ -16,6 +16,9 @@ desktop.ini
 .idea/
 .vscode/
 
+# 质检工具落盘产物（hook_density.py 默认写到 CWD，不提交）
+钩子体检报告.md
+
 # 草稿与生成物（不提交，除非显式指定）
 _drafts/
 _output/
